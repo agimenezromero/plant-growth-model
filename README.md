@@ -34,9 +34,9 @@ In the example notebook, $\sigma$ is calibrated for each value of $r_{\max}$ so 
 
 Resources acquired by individual \(i\) are calculated as
 
-$$R_i(t)=\sum_{j:d_{ij}<r_i(t)}R_j(t)\exp[-\alpha_i(t)d_{ij}],$$
+$$R_i(t)=\sum_{j\in\mathcal{U}} R_j(t)\exp[-\alpha_i(t)d_{ij}],$$
 
-where $R_j(t)$ is the resource available in grid cell $j$, $d_{ij}$ is the periodic Euclidean distance between plant $i$ and cell $j$, and the sum is taken over all cells within the plant radius.
+where $\mathcal{U}$ denotes the neighbourhood of the individual, defined as $d_{ij}<r_i(t)$, $R_j(t)$ is the resource available in grid cell $j$, $d_{ij}$ is the periodic Euclidean distance between plant $i$ and cell $j$, and the sum is taken over all cells within the plant radius.
 
 The distance-decay coefficient is
 
