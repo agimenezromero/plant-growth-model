@@ -145,4 +145,4 @@ plants_disturbed, biomass_removed = simulate_disturbance(
 
 If using this code, cite the associated manuscript:
 
-> Qi, M., Giménez-Romero, À., Chen, J., Sun, Q., Sun, T. & Salguero-Gómez, R. *Density dependence buffers natural populations against multiple stressors*. Manuscript in preparation.
+> Qi, M., Giménez-Romero, À., Chen, J., Sun, Q., Sun, T. & Salguero-Gómez, R. *Density dependence buffers natural populations against multiple stressors*.
